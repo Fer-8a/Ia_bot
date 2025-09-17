@@ -1,0 +1,1 @@
+mi bot es un asistente interactivo para Discord que puede conversar, responder preguntas, realizar operaciones matemáticas, enviar memes, generar contraseñas, manejar imágenes y analizar imágenes usando inteligencia artificial. Todo esto lo hace de manera amigable y automatizada para los usuarios del servidor.
